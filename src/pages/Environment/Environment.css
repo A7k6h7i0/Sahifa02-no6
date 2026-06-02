@@ -1,0 +1,29 @@
+.category-header {
+  background-color: var(--color-primary);
+  color: white;
+  padding: var(--spacing-xxl) 0;
+  margin-bottom: var(--spacing-xl);
+  border-radius: 0;
+  border-left: none;
+  border-right: none;
+  background-image: linear-gradient(135deg, rgba(46, 125, 50, 0.9), rgba(27, 94, 32, 0.9)), url('https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1500&q=80');
+  background-size: cover;
+  background-position: center;
+}
+
+.category-header h1 {
+  color: white;
+  font-size: 2.5rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.category-header p {
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.pagination {
+  margin-top: var(--spacing-xxl);
+  display: flex;
+  justify-content: center;
+}

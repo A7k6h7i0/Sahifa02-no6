@@ -1,0 +1,166 @@
+.site-header {
+  width: 100%;
+}
+
+/* Top Bar */
+.top-bar {
+  background-color: var(--color-primary-dark);
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 0.8rem;
+  border-bottom: 3px solid var(--color-accent);
+}
+
+.top-bar-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 36px;
+}
+
+.top-socials a {
+  margin-left: 15px;
+  color: white;
+  font-weight: 600;
+}
+
+.top-socials a:hover {
+  color: var(--color-accent);
+}
+
+/* Header Main */
+.header-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.logo-text {
+  font-size: 3rem;
+  letter-spacing: -1px;
+  color: var(--color-text-main);
+  margin-bottom: 0;
+}
+
+.logo-text span {
+  color: var(--color-primary);
+}
+
+.tagline {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  font-family: var(--font-heading);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.ad-placeholder {
+  width: 728px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-muted);
+  font-weight: 600;
+  max-width: 100%;
+}
+
+/* Navigation */
+.nav-wrapper {
+  background-color: var(--color-primary);
+  transition: all var(--transition-normal);
+  z-index: 1000;
+}
+
+.nav-wrapper.sticky {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--glass-bg);
+  border-top: none;
+  border-radius: 0;
+  animation: slideDown 0.4s ease-out forwards;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+}
+
+.nav-menu li a {
+  display: block;
+  padding: 15px 20px;
+  color: white;
+  font-family: var(--font-heading);
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  position: relative;
+}
+
+.nav-wrapper.sticky .nav-menu li a {
+  color: var(--color-text-main);
+}
+
+.nav-menu li a:hover, .nav-menu li a.active {
+  color: var(--color-accent);
+}
+
+.nav-wrapper.sticky .nav-menu li a:hover, .nav-wrapper.sticky .nav-menu li a.active {
+  color: var(--color-primary);
+}
+
+.nav-search input {
+  padding: 8px 15px;
+  border: none;
+  border-radius: 20px;
+  font-family: var(--font-body);
+  outline: none;
+  width: 200px;
+  transition: width var(--transition-normal);
+}
+
+.nav-search input:focus {
+  width: 250px;
+  box-shadow: 0 0 0 2px var(--color-accent);
+}
+
+.nav-wrapper.sticky .nav-search input {
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid var(--color-border);
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 992px) {
+  .header-main {
+    flex-direction: column;
+    text-align: center;
+    gap: var(--spacing-md);
+  }
+  .ad-placeholder {
+    display: none; /* Hide huge ad on mobile */
+  }
+  .nav-menu {
+    display: none; /* In a real app, replace with hamburger */
+  }
+  .main-nav {
+    justify-content: center;
+    padding: 10px 0;
+  }
+}
